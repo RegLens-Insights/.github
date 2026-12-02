@@ -4,21 +4,21 @@
 
 Every jurisdiction [RegLens](https://www.reglens.info) carries, how much of it there is, and when it last updated. Regenerated every 6 hours; the commit history of this file is the record of when coverage actually moved.
 
-**665,156 bills** across **52 jurisdictions** — federal plus 51 state-level jurisdictions.
+**665,244 bills** across **52 jurisdictions** — federal plus 51 state-level jurisdictions.
 
-State-level: **51 live · 0 stale · 0 dormant**. Bill counts as of 2026-12-01 00:40 UTC.
+State-level: **50 live · 1 stale · 0 dormant**. Bill counts as of 2026-12-02 00:40 UTC.
 
 ## Data sources
 
 | Source | Last success | Status |
 | --- | --- | --- |
-| Federal bills | 2026-11-30 06:00 UTC | 🟢 Operational |
-| State legislation | 2026-12-01 03:13 UTC | 🟢 Operational |
-| Agency actions | 2026-11-30 06:50 UTC | 🟢 Operational |
-| Court cases | 2026-11-30 06:20 UTC | 🟢 Operational |
-| Enacted laws | 2026-11-30 06:30 UTC | 🟢 Operational |
-| Committees | 2026-11-30 06:40 UTC | 🟢 Operational |
-| Hearings | 2026-11-30 06:10 UTC | 🟢 Operational |
+| Federal bills | 2026-12-01 06:01 UTC | 🟢 Operational |
+| State legislation | 2026-12-02 03:38 UTC | 🟢 Operational |
+| Agency actions | 2026-12-01 06:50 UTC | 🟢 Operational |
+| Court cases | 2026-12-01 06:20 UTC | 🟢 Operational |
+| Enacted laws | 2026-12-01 06:30 UTC | 🟢 Operational |
+| Committees | 2026-12-01 06:40 UTC | 🟢 Operational |
+| Hearings | 2026-12-01 06:10 UTC | 🟢 Operational |
 
 ## Jurisdictions
 
@@ -28,58 +28,58 @@ Freshness is when a source last *reported*, not when a legislature last *acted* 
 
 | Jurisdiction | Bills | Last success | Status |
 | --- | ---: | --- | --- |
-| **Federal — U.S. Congress** | 33,392 | 2026-11-30 06:00 UTC | 🟢 Live |
-| Alabama | 6,652 | 2026-12-01 03:08 UTC | 🟢 Live |
-| Alaska | 4,012 | 2026-12-01 03:03 UTC | 🟢 Live |
-| Arizona | 10,725 | 2026-12-01 02:48 UTC | 🟢 Live |
-| Arkansas | 5,519 | 2026-12-01 03:13 UTC | 🟢 Live |
-| California | 21,426 | 2026-12-01 02:07 UTC | 🟢 Live |
-| Colorado | 7,763 | 2026-12-01 02:18 UTC | 🟢 Live |
-| Connecticut | 12,077 | 2026-11-30 03:18 UTC | 🟢 Live |
-| DC | 3,937 | 2026-11-30 03:23 UTC | 🟢 Live |
-| Delaware | 5,096 | 2026-11-30 03:28 UTC | 🟢 Live |
-| Florida | 11,931 | 2026-12-01 02:53 UTC | 🟢 Live |
-| Georgia | 10,889 | 2026-12-01 02:33 UTC | 🟢 Live |
-| Hawaii | 20,421 | 2026-12-01 01:38 UTC | 🟢 Live |
-| Idaho | 7,024 | 2026-11-30 03:38 UTC | 🟢 Live |
-| Illinois | 36,447 | 2026-12-01 01:03 UTC | 🟢 Live |
-| Indiana | 7,120 | 2026-11-30 03:43 UTC | 🟢 Live |
-| Iowa | 5,642 | 2026-11-30 03:33 UTC | 🟢 Live |
-| Kansas | 4,501 | 2026-11-30 03:48 UTC | 🟢 Live |
-| Kentucky | 7,337 | 2026-12-01 02:57 UTC | 🟢 Live |
-| Louisiana | 9,453 | 2026-11-30 04:03 UTC | 🟢 Live |
-| Maine | 3,776 | 2026-11-30 04:18 UTC | 🟢 Live |
-| Maryland | 11,134 | 2026-11-30 04:13 UTC | 🟢 Live |
-| Massachusetts | 18,581 | 2026-12-01 02:28 UTC | 🟢 Live |
-| Michigan | 6,580 | 2026-11-30 04:28 UTC | 🟢 Live |
-| Minnesota | 23,031 | 2026-12-01 01:08 UTC | 🟢 Live |
-| Mississippi | 15,656 | 2026-11-30 04:43 UTC | 🟢 Live |
-| Missouri | 11,654 | 2026-11-30 04:33 UTC | 🟢 Live |
-| Montana | 9,730 | 2026-11-30 04:48 UTC | 🟢 Live |
-| Nebraska | 3,228 | 2026-11-30 05:03 UTC | 🟢 Live |
-| Nevada | 7,314 | 2026-11-30 05:18 UTC | 🟢 Live |
-| New Hampshire | 11,180 | 2026-11-30 05:08 UTC | 🟢 Live |
-| New Jersey | 46,413 | 2026-12-01 01:53 UTC | 🟢 Live |
-| New Mexico | 6,357 | 2026-11-30 05:13 UTC | 🟢 Live |
-| New York | 59,971 | 2026-12-01 02:22 UTC | 🟢 Live |
-| North Carolina | 5,673 | 2026-12-01 02:43 UTC | 🟢 Live |
-| North Dakota | 5,014 | 2026-11-30 04:53 UTC | 🟢 Live |
-| Ohio | 6,415 | 2026-12-01 02:23 UTC | 🟢 Live |
-| Oklahoma | 18,836 | 2026-12-01 01:28 UTC | 🟢 Live |
-| Oregon | 8,002 | 2026-11-30 05:23 UTC | 🟢 Live |
-| Pennsylvania | 11,467 | 2026-12-01 02:13 UTC | 🟢 Live |
-| Rhode Island | 11,659 | 2026-11-30 05:28 UTC | 🟢 Live |
-| South Carolina | 5,317 | 2026-11-30 05:33 UTC | 🟢 Live |
-| South Dakota | 6,201 | 2026-11-30 05:38 UTC | 🟢 Live |
-| Tennessee | 19,754 | 2026-12-01 01:18 UTC | 🟢 Live |
-| Texas | 36,905 | 2026-12-01 02:37 UTC | 🟢 Live |
-| Utah | 10,194 | 2026-11-30 05:43 UTC | 🟢 Live |
-| Vermont | 6,195 | 2026-11-30 05:48 UTC | 🟢 Live |
-| Virginia | 15,658 | 2026-12-01 02:38 UTC | 🟢 Live |
-| Washington | 8,423 | 2026-12-01 02:08 UTC | 🟢 Live |
-| West Virginia | 12,034 | 2026-11-30 05:58 UTC | 🟢 Live |
-| Wisconsin | 7,279 | 2026-11-30 05:53 UTC | 🟢 Live |
-| Wyoming | 4,161 | 2026-12-01 02:03 UTC | 🟢 Live |
+| **Federal — U.S. Congress** | 33,415 | 2026-12-01 06:01 UTC | 🟢 Live |
+| Alabama | 6,652 | 2026-12-02 03:08 UTC | 🟢 Live |
+| Alaska | 4,012 | 2026-12-02 03:03 UTC | 🟢 Live |
+| Arizona | 10,725 | 2026-12-02 02:48 UTC | 🟢 Live |
+| Arkansas | 5,519 | 2026-12-02 03:13 UTC | 🟢 Live |
+| California | 21,429 | 2026-12-02 02:07 UTC | 🟢 Live |
+| Colorado | 7,763 | 2026-12-02 02:18 UTC | 🟢 Live |
+| Connecticut | 12,077 | 2026-12-02 03:18 UTC | 🟢 Live |
+| DC | 3,937 | 2026-12-02 03:23 UTC | 🟢 Live |
+| Delaware | 5,096 | 2026-12-02 03:28 UTC | 🟢 Live |
+| Florida | 11,931 | 2026-12-02 02:53 UTC | 🟢 Live |
+| Georgia | 10,889 | 2026-12-02 02:33 UTC | 🟢 Live |
+| Hawaii | 20,438 | 2026-12-02 01:38 UTC | 🟢 Live |
+| Idaho | 7,024 | 2026-12-02 03:38 UTC | 🟢 Live |
+| Illinois | 36,447 | 2026-12-02 01:03 UTC | 🟢 Live |
+| Indiana | 7,120 | 2026-12-01 03:43 UTC | 🟢 Live |
+| Iowa | 5,642 | 2026-12-02 03:33 UTC | 🟢 Live |
+| Kansas | 4,501 | 2026-12-01 03:48 UTC | 🟢 Live |
+| Kentucky | 7,337 | 2026-12-02 02:57 UTC | 🟢 Live |
+| Louisiana | 9,453 | 2026-12-01 04:03 UTC | 🟢 Live |
+| Maine | 3,776 | 2026-12-01 04:18 UTC | 🟢 Live |
+| Maryland | 11,134 | 2026-12-01 04:13 UTC | 🟢 Live |
+| Massachusetts | 18,584 | 2026-12-02 02:28 UTC | 🟢 Live |
+| Michigan | 6,580 | 2026-12-01 04:28 UTC | 🟢 Live |
+| Minnesota | 23,031 | 2026-12-02 01:08 UTC | 🟢 Live |
+| Mississippi | 15,656 | 2026-12-01 04:43 UTC | 🟢 Live |
+| Missouri | 11,655 | 2026-12-01 04:33 UTC | 🟢 Live |
+| Montana | 9,730 | 2026-12-01 04:48 UTC | 🟢 Live |
+| Nebraska | 3,228 | 2026-12-01 05:03 UTC | 🟢 Live |
+| Nevada | 7,320 | 2026-12-01 05:18 UTC | 🟢 Live |
+| New Hampshire | 11,180 | 2026-12-01 05:08 UTC | 🟢 Live |
+| New Jersey | 46,421 | 2026-12-02 01:53 UTC | 🟢 Live |
+| New Mexico | 6,357 | 2026-12-01 05:13 UTC | 🟢 Live |
+| New York | 59,975 | 2026-12-02 02:22 UTC | 🟢 Live |
+| North Carolina | 5,673 | 2026-12-02 02:43 UTC | 🟢 Live |
+| North Dakota | 5,014 | 2026-12-01 04:53 UTC | 🟢 Live |
+| Ohio | 6,415 | 2026-11-26 03:25 UTC | 🟡 Stale |
+| Oklahoma | 18,838 | 2026-12-02 01:28 UTC | 🟢 Live |
+| Oregon | 8,002 | 2026-12-01 05:23 UTC | 🟢 Live |
+| Pennsylvania | 11,467 | 2026-12-02 02:13 UTC | 🟢 Live |
+| Rhode Island | 11,659 | 2026-12-01 05:28 UTC | 🟢 Live |
+| South Carolina | 5,317 | 2026-12-01 05:33 UTC | 🟢 Live |
+| South Dakota | 6,201 | 2026-12-01 05:38 UTC | 🟢 Live |
+| Tennessee | 19,758 | 2026-12-02 01:18 UTC | 🟢 Live |
+| Texas | 36,916 | 2026-12-02 02:37 UTC | 🟢 Live |
+| Utah | 10,194 | 2026-12-01 05:43 UTC | 🟢 Live |
+| Vermont | 6,195 | 2026-12-01 05:48 UTC | 🟢 Live |
+| Virginia | 15,660 | 2026-12-02 02:38 UTC | 🟢 Live |
+| Washington | 8,423 | 2026-12-02 02:08 UTC | 🟢 Live |
+| West Virginia | 12,034 | 2026-12-01 05:58 UTC | 🟢 Live |
+| Wisconsin | 7,279 | 2026-12-01 05:53 UTC | 🟢 Live |
+| Wyoming | 4,165 | 2026-12-02 02:03 UTC | 🟢 Live |
 
 ---
 
