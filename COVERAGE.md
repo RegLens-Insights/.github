@@ -13,7 +13,7 @@ State-level: **51 live · 0 stale · 0 dormant**. Bill counts as of 2026-12-19 1
 | Source | Last success | Status |
 | --- | --- | --- |
 | Federal bills | 2026-12-19 06:01 UTC | 🟢 Operational |
-| State legislation | 2026-12-19 12:37 UTC | 🟢 Operational |
+| State legislation | 2026-12-19 17:18 UTC | 🟢 Operational |
 | Agency actions | 2026-12-19 06:50 UTC | 🟢 Operational |
 | Court cases | 2026-12-19 06:20 UTC | 🟢 Operational |
 | Enacted laws | 2026-12-19 06:30 UTC | 🟢 Operational |
@@ -33,7 +33,7 @@ Freshness is when a source last *reported*, not when a legislature last *acted* 
 | Alaska | 4,012 | 2026-12-19 03:03 UTC | 🟢 Live |
 | Arizona | 10,725 | 2026-12-19 02:48 UTC | 🟢 Live |
 | Arkansas | 5,520 | 2026-12-19 03:13 UTC | 🟢 Live |
-| California | 21,432 | 2026-12-19 12:07 UTC | 🟢 Live |
+| California | 21,432 | 2026-12-19 16:07 UTC | 🟢 Live |
 | Colorado | 7,763 | 2026-12-19 02:18 UTC | 🟢 Live |
 | Connecticut | 12,077 | 2026-12-19 03:18 UTC | 🟢 Live |
 | DC | 4,027 | 2026-12-19 03:23 UTC | 🟢 Live |
@@ -42,7 +42,7 @@ Freshness is when a source last *reported*, not when a legislature last *acted* 
 | Georgia | 10,889 | 2026-12-19 02:33 UTC | 🟢 Live |
 | Hawaii | 20,840 | 2026-12-19 09:38 UTC | 🟢 Live |
 | Idaho | 7,024 | 2026-12-19 03:38 UTC | 🟢 Live |
-| Illinois | 36,674 | 2026-12-19 09:03 UTC | 🟢 Live |
+| Illinois | 36,674 | 2026-12-19 17:03 UTC | 🟢 Live |
 | Indiana | 7,200 | 2026-12-19 03:43 UTC | 🟢 Live |
 | Iowa | 5,662 | 2026-12-19 03:33 UTC | 🟢 Live |
 | Kansas | 4,501 | 2026-12-19 03:48 UTC | 🟢 Live |
@@ -52,7 +52,7 @@ Freshness is when a source last *reported*, not when a legislature last *acted* 
 | Maryland | 11,134 | 2026-12-19 04:13 UTC | 🟢 Live |
 | Massachusetts | 18,669 | 2026-12-19 02:28 UTC | 🟢 Live |
 | Michigan | 6,767 | 2026-12-19 04:28 UTC | 🟢 Live |
-| Minnesota | 23,031 | 2026-12-19 09:08 UTC | 🟢 Live |
+| Minnesota | 23,031 | 2026-12-19 17:08 UTC | 🟢 Live |
 | Mississippi | 15,657 | 2026-12-19 04:43 UTC | 🟢 Live |
 | Missouri | 11,658 | 2026-12-19 04:33 UTC | 🟢 Live |
 | Montana | 10,533 | 2026-12-19 04:48 UTC | 🟢 Live |
@@ -61,7 +61,7 @@ Freshness is when a source last *reported*, not when a legislature last *acted* 
 | New Hampshire | 11,284 | 2026-12-19 05:08 UTC | 🟢 Live |
 | New Jersey | 46,513 | 2026-12-19 09:53 UTC | 🟢 Live |
 | New Mexico | 6,357 | 2026-12-19 05:13 UTC | 🟢 Live |
-| New York | 59,983 | 2026-12-19 12:22 UTC | 🟢 Live |
+| New York | 59,983 | 2026-12-19 16:22 UTC | 🟢 Live |
 | North Carolina | 5,678 | 2026-12-19 02:43 UTC | 🟢 Live |
 | North Dakota | 5,014 | 2026-12-19 04:53 UTC | 🟢 Live |
 | Ohio | 6,416 | 2026-12-19 02:23 UTC | 🟢 Live |
@@ -71,8 +71,8 @@ Freshness is when a source last *reported*, not when a legislature last *acted* 
 | Rhode Island | 11,664 | 2026-12-19 05:28 UTC | 🟢 Live |
 | South Carolina | 5,317 | 2026-12-19 05:33 UTC | 🟢 Live |
 | South Dakota | 6,216 | 2026-12-19 05:38 UTC | 🟢 Live |
-| Tennessee | 19,822 | 2026-12-19 09:18 UTC | 🟢 Live |
-| Texas | 37,322 | 2026-12-19 12:37 UTC | 🟢 Live |
+| Tennessee | 19,822 | 2026-12-19 17:18 UTC | 🟢 Live |
+| Texas | 37,322 | 2026-12-19 16:37 UTC | 🟢 Live |
 | Utah | 10,194 | 2026-12-19 05:43 UTC | 🟢 Live |
 | Vermont | 6,195 | 2026-12-19 05:48 UTC | 🟢 Live |
 | Virginia | 15,693 | 2026-12-19 02:38 UTC | 🟢 Live |
