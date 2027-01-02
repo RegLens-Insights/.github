@@ -4,16 +4,16 @@
 
 Every jurisdiction [RegLens](https://www.reglens.info) carries, how much of it there is, and when it last updated. Regenerated every 6 hours; the commit history of this file is the record of when coverage actually moved.
 
-**673,641 bills** across **52 jurisdictions** — federal plus 51 state-level jurisdictions.
+**673,649 bills** across **52 jurisdictions** — federal plus 51 state-level jurisdictions.
 
-State-level: **51 live · 0 stale · 0 dormant**. Bill counts as of 2027-01-02 06:40 UTC.
+State-level: **51 live · 0 stale · 0 dormant**. Bill counts as of 2027-01-02 18:40 UTC.
 
 ## Data sources
 
 | Source | Last success | Status |
 | --- | --- | --- |
 | Federal bills | 2027-01-02 06:02 UTC | 🟢 Operational |
-| State legislation | 2027-01-02 06:37 UTC | 🟢 Operational |
+| State legislation | 2027-01-02 18:37 UTC | 🟢 Operational |
 | Agency actions | 2027-01-02 06:50 UTC | 🟢 Operational |
 | Court cases | 2027-01-02 06:20 UTC | 🟢 Operational |
 | Enacted laws | 2027-01-02 06:30 UTC | 🟢 Operational |
@@ -33,16 +33,16 @@ Freshness is when a source last *reported*, not when a legislature last *acted* 
 | Alaska | 4,012 | 2027-01-02 03:03 UTC | 🟢 Live |
 | Arizona | 10,858 | 2027-01-02 02:48 UTC | 🟢 Live |
 | Arkansas | 5,572 | 2027-01-02 03:13 UTC | 🟢 Live |
-| California | 21,670 | 2027-01-02 06:07 UTC | 🟢 Live |
+| California | 21,670 | 2027-01-02 18:07 UTC | 🟢 Live |
 | Colorado | 7,763 | 2027-01-02 02:18 UTC | 🟢 Live |
 | Connecticut | 12,077 | 2027-01-02 03:18 UTC | 🟢 Live |
 | DC | 4,031 | 2027-01-02 03:23 UTC | 🟢 Live |
 | Delaware | 5,105 | 2027-01-02 03:28 UTC | 🟢 Live |
 | Florida | 12,036 | 2027-01-02 02:53 UTC | 🟢 Live |
 | Georgia | 10,889 | 2027-01-02 02:33 UTC | 🟢 Live |
-| Hawaii | 20,976 | 2027-01-02 01:38 UTC | 🟢 Live |
+| Hawaii | 20,984 | 2027-01-02 17:38 UTC | 🟢 Live |
 | Idaho | 7,024 | 2027-01-02 03:38 UTC | 🟢 Live |
-| Illinois | 36,856 | 2027-01-02 01:03 UTC | 🟢 Live |
+| Illinois | 36,856 | 2027-01-02 17:03 UTC | 🟢 Live |
 | Indiana | 7,314 | 2027-01-02 03:43 UTC | 🟢 Live |
 | Iowa | 5,667 | 2027-01-02 03:33 UTC | 🟢 Live |
 | Kansas | 4,501 | 2027-01-02 03:48 UTC | 🟢 Live |
@@ -52,27 +52,27 @@ Freshness is when a source last *reported*, not when a legislature last *acted* 
 | Maryland | 11,134 | 2027-01-02 04:13 UTC | 🟢 Live |
 | Massachusetts | 18,754 | 2027-01-02 02:28 UTC | 🟢 Live |
 | Michigan | 6,793 | 2027-01-02 04:28 UTC | 🟢 Live |
-| Minnesota | 23,031 | 2027-01-02 01:08 UTC | 🟢 Live |
+| Minnesota | 23,031 | 2027-01-02 17:08 UTC | 🟢 Live |
 | Mississippi | 15,657 | 2027-01-02 04:43 UTC | 🟢 Live |
 | Missouri | 11,667 | 2027-01-02 04:33 UTC | 🟢 Live |
 | Montana | 11,260 | 2027-01-02 04:48 UTC | 🟢 Live |
 | Nebraska | 3,228 | 2027-01-02 05:03 UTC | 🟢 Live |
 | Nevada | 8,059 | 2027-01-02 05:18 UTC | 🟢 Live |
 | New Hampshire | 11,543 | 2027-01-02 05:08 UTC | 🟢 Live |
-| New Jersey | 47,597 | 2027-01-02 01:53 UTC | 🟢 Live |
+| New Jersey | 47,597 | 2027-01-02 17:53 UTC | 🟢 Live |
 | New Mexico | 6,357 | 2027-01-02 05:13 UTC | 🟢 Live |
-| New York | 59,983 | 2027-01-02 06:22 UTC | 🟢 Live |
+| New York | 59,983 | 2027-01-02 18:22 UTC | 🟢 Live |
 | North Carolina | 5,678 | 2027-01-02 02:43 UTC | 🟢 Live |
 | North Dakota | 5,191 | 2027-01-02 04:53 UTC | 🟢 Live |
 | Ohio | 6,442 | 2027-01-02 02:23 UTC | 🟢 Live |
-| Oklahoma | 19,161 | 2027-01-02 01:28 UTC | 🟢 Live |
+| Oklahoma | 19,161 | 2027-01-02 17:28 UTC | 🟢 Live |
 | Oregon | 8,002 | 2027-01-02 05:23 UTC | 🟢 Live |
 | Pennsylvania | 11,467 | 2027-01-02 02:13 UTC | 🟢 Live |
 | Rhode Island | 11,664 | 2027-01-02 05:28 UTC | 🟢 Live |
 | South Carolina | 5,578 | 2027-01-02 05:33 UTC | 🟢 Live |
 | South Dakota | 6,253 | 2027-01-02 05:38 UTC | 🟢 Live |
-| Tennessee | 19,837 | 2027-01-02 01:18 UTC | 🟢 Live |
-| Texas | 37,442 | 2027-01-02 06:37 UTC | 🟢 Live |
+| Tennessee | 19,837 | 2027-01-02 17:18 UTC | 🟢 Live |
+| Texas | 37,442 | 2027-01-02 18:37 UTC | 🟢 Live |
 | Utah | 10,436 | 2027-01-02 05:43 UTC | 🟢 Live |
 | Vermont | 6,195 | 2027-01-02 05:48 UTC | 🟢 Live |
 | Virginia | 15,769 | 2027-01-02 02:38 UTC | 🟢 Live |
